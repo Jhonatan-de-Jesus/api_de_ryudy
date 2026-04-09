@@ -30,3 +30,5 @@ async function buscarCep(valor) {
 function limparCampos() {
     ['logradouro', 'bairro', 'cidade', 'uf'].forEach(id => document.getElementById(id).value = "");
 }
+
+// Atualizado
